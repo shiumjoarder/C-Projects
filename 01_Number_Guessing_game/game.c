@@ -39,8 +39,6 @@ int main()
     }
     printf("\n");
 
-    
-
     random = rand() % range + 1; // guessing between 1 to 100
 
     do
@@ -57,9 +55,8 @@ int main()
             }
         }
 
-       
-         attempts++;
-         
+        attempts++;
+
         if (guess < random)
         {
             printf("\nGuess larger number.");
@@ -73,8 +70,8 @@ int main()
         {
             printf("\nCongratulations !! You have successfully guessed the Number in %d attempts", attempts);
         }
-            
-        if (max_attempts>0 && attempts >= max_attempts)
+
+        if (max_attempts > 0 && attempts >= max_attempts)
         {
             printf("\n GAME OVER !! You've used all %d attempts.\n", max_attempts);
             printf("The number was : %d\n", random);
